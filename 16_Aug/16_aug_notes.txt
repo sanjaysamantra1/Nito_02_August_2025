@@ -104,3 +104,42 @@ TypeScript
 5.interpreted language			5.compiles the code
 6.errors at runtime				6.errors during the development time
 7.generics-no					7.generics-yes
+
+
+
+
+Angular installation
+====================
+1. download Nodejs and install 
+   https://nodejs.org/en/download/
+
+2. check nodejs is installed	 
+   node -v (in command prompt)
+
+3. check if NPM is installed (NPM-Node Package Manager)
+   npm -v 
+
+4. install angular CLI (Command Line Interface)
+   npm install -g @angular/cli
+		OR
+   npm install -g @angular/cli@latest
+		OR
+   npm install -g @angular/cli@19
+Note: for MAC if the above command doesn't work plz add sudo (sudo npm install -g @angular/cli)
+
+5. check if angular CLI  is installed??
+   ng v  
+   npx ng v
+   ng help
+
+6. create a new angular project (go to the folder where project needs to be created)
+   ng new project1 (project1 - name of the project, can be any other valid name)
+   npx ng new project1 --defaults
+   
+   you will be prompted for few things, just press 'ENTER'
+   1. CSS/SCSS/LESS - select css
+
+7. Run the project / Start the project
+   in command prompt go to the project directory (ex: c:/users/sanjay/angular/project1)
+   Run the Below command 
+   ng serve   
