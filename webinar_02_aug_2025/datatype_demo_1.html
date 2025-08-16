@@ -1,0 +1,20 @@
+<script>
+    //  -Primitives are immutable, non-primitives are mutable
+    // -primitives are compared by value, non-primitives are compared by address/reference
+
+    let str = 'Sanjay'; // immutable
+    str[0] = 'T';
+    str[1] = 'b';
+    console.log(str);
+
+    let arr = [10, 20, 30, 40, 50]; // mutable
+    arr[0] = 15;
+    arr[1] = 25;
+    console.log(arr);
+
+    console.log(10 == 10); // true
+    console.log('hello' == 'hello'); // true
+
+    console.log([10, 20] == [10, 20]); // false
+    console.log({} == {}); // false
+</script>

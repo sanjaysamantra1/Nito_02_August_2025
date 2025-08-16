@@ -1,0 +1,14 @@
+<script>
+    async function fetchData() {
+        let userNames = ['sanjaysamantra1', 'google', 'angular'];
+
+        let promiseArr = userNames.map(userName => {
+            return fetch(`https://api.github.com/users/${userName}`)
+        });
+
+        let responseArr = await Promise.all(promiseArr);
+        let finalResponseArr = await Promise.all(responseArr.map(response => response.json()));
+        console.log(finalResponseArr)
+    }
+    fetchData();
+</script>

@@ -1,0 +1,24 @@
+<script>
+    // Function Declaration / named
+    function add(a, b) {
+        console.log(`Addition of ${a} & ${b} is ${a + b}`)
+    }
+    add(10, 20);
+
+    // Function Expression / anonymous
+    var sub = function (a, b) {
+        console.log(`Subtraction of ${a} & ${b} is ${a - b}`)
+    }
+    sub(20, 10);
+
+    // Self Invoked
+    (function (a, b) {
+        console.log(`Multiplication of ${a} & ${b} is ${a * b}`)
+    })(10, 20);
+
+    // Arrow Function
+    var div = (a, b) => {
+        console.log(`Division of ${a} & ${b} is ${a / b}`)
+    }
+    div(20, 4)
+</script>

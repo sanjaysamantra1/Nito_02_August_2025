@@ -1,0 +1,13 @@
+<script>
+    async function fetchData() {
+        try {
+            let response = await fetch('https://jsonplaceholder.typicode.com/users');
+            let finalresponse = await response.json();
+            console.log(finalresponse)
+        } catch (err) {
+            console.log('something went wrong')
+        }
+    }
+    fetchData();
+    // Uncaught SyntaxError: await is only valid in async functions
+</script>

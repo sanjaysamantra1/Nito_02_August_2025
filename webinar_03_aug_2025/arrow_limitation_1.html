@@ -1,0 +1,15 @@
+<script>
+    let obj = {
+        firstName: 'virat',
+        lastName: 'kohli',
+
+        fullName1: function () { // this = obj
+            console.log(this.firstName, this.lastName, this);
+        },
+        fullName2: () => { // this = window
+            console.log(this.firstName, this.lastName, this)
+        }
+    }
+    obj.fullName1(); // virat kohli
+    obj.fullName2(); // undefined undefined
+</script>

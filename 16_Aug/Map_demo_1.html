@@ -1,0 +1,25 @@
+<script>
+    let str = 'entertainment';
+
+    // object
+    let obj = {};
+    for (let char of str) {
+        if (obj[char]) {
+            obj[char] = obj[char] + 1;
+        } else {
+            obj[char] = 1;
+        }
+    }
+    console.log(obj);
+
+    // Map
+    let charMap = new Map();
+    for (let char of str) {
+        if (charMap.has(char)) {
+            charMap.set(char, charMap.get(char) + 1)
+        } else {
+            charMap.set(char, 1);
+        }
+    }
+    console.log(charMap);
+</script>

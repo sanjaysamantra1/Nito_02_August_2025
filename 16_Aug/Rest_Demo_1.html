@@ -1,0 +1,23 @@
+<script>
+    function add2Nums(a, b) {
+        console.log(a + b)
+    }
+    add2Nums(10, 20);
+
+    function add3Nums(a, b, c) {
+        console.log(a + b + c)
+    }
+    add3Nums(10, 20, 30);
+
+
+    function addNNums(...arr) { // REST parameter
+        let result = 0;
+        for (ele of arr) {
+            result = result + ele;
+        }
+        console.log(result)
+    }
+    addNNums(10, 20)
+    addNNums(10, 20, 30)
+    addNNums(10, 20, 30, 40, 50)
+</script>

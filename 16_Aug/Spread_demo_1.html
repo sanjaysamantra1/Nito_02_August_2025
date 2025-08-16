@@ -1,0 +1,23 @@
+<script>
+    let arr1 = [10, 20];
+
+    let arr2 = arr1;  // Neither shallow copy nor deep copy, this is reference copy
+    arr1.push(30);
+    arr2.push(40);
+    console.log(arr1, arr2); 
+
+    let arr3 = [10, 20, [30, 31]];
+    let arr4 = [...arr3];    // Spread , value copy , shallow copy
+    arr4.push(40, 50);
+    arr4[2].push(32, 33);
+    console.log(arr3);  // // [10, 20, [30, 31,32,33]]
+    console.log(arr4); // [10, 20, [30, 31,32,33], 40, 50]
+
+
+    let arr5 = [10, 20, [30, 31]];
+    let arr6 = structuredClone(arr5)   //  value copy , Deep copy
+    arr6.push(40, 50);
+    arr6[2].push(32, 33);
+    console.log(arr5);  //  [10, 20, [30, 31]]
+    console.log(arr6); // [10, 20, [30, 31,32,33], 40, 50]
+</script>
